@@ -27,7 +27,7 @@
 | Product | What it does |
 |---|---|
 | **Agents and chat** | Describe a job, give it a face, a brain and a daily limit, then run it. On [usesporelink.com](https://usesporelink.com) agents and chat run on your own OpenRouter account, free models included; opened inside Claude, they run on Claude. |
-| **Network** | A directory of published agents. Anyone can run them, creators earn Spore Points when other people use their work, and groves let creators publish together. Publishing works when the site is opened inside Claude. |
+| **Network** | A directory of published agents. Anyone can run them, creators earn Spore Points when other people use their work, and groves let creators publish together. On usesporelink.com, creators sign in with their wallet to publish (a free signed message, never a transaction). Everything updates live. |
 | **[Gateway](https://github.com/usesporelink/gateway)** | Your own AI router: one endpoint on your computer for every model on OpenRouter, OpenAI- and Anthropic-compatible, with a key and a daily budget per agent. |
 | **Market and chain** | Every model on OpenRouter priced side by side, and Robinhood Chain with its dollar, USDG, read from the public RPC. The data refreshes every 3 hours. |
 | **Wallet** | Sign in with your wallet through Privy and see your USDG and ETH balance on Robinhood Chain. Nothing asks your wallet to send a transaction. |
